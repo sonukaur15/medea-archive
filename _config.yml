@@ -8,11 +8,12 @@
 # URL VARIABLES
 #
 # site domain, full URL to the production location of your collection
-url: 
+url: https://sonutron.github.io
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: 
+baseurl: /projectdemo
 # location of code, the full url to your github repository
-source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
+source-code: https://github.com/sonutron/projectdemo
+
 
 ##########
 # SITE SETTINGS
@@ -20,11 +21,10 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
 # title of site appears in banner
 title: The Roman Medea
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: Digital Collection and Repository of the Roman Medea
+tagline: A Digital Collection and Repository of the Roman Medea
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "The Roman Medea is a digital archive and collection of primary sources from the Ancient Roman world about Medea
-."
+description: "The Roman Medea is a digital archive and collection of primary sources from the Ancient Roman world regarding Medea. The collection is focused on material culture and artwork."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
 keywords: classics; rome; medea
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
@@ -51,11 +51,11 @@ metadata: medea_metadata
 #
 # Enter name and link for your organization (replacing the name and links below)
 # These values will be used in attribution and data 
-organization-name: "Center for Digital Inquiry and Learning (CDIL)"
-organization-link: https://cdil.lib.uidaho.edu/
+organization-name: 
+organization-link: 
 # Add logo image links if you would like them to appear in banner and footer. Delete or leave blank to remove logos.
-organization-logo-banner: https://www.lib.uidaho.edu/collectionbuilder/cdil-black.png
-organization-logo-nav: https://www.lib.uidaho.edu/collectionbuilder/cdil-white.png
+organization-logo-banner: 
+organization-logo-nav: 
 
 ##########
 # ROBOTS EXCLUDE

@@ -18,8 +18,5 @@ padding: 6em
 # Look in _includes/feature for options to easily add features to the page
 ---
 
-## About The Roman Medea
-
 work in progress!
-
 {% include feature/image.html objectid="fresco05" width="75" %} 
