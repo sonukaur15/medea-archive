@@ -1,7 +1,18 @@
 field,display_name,btn,hidden,sort_name,facet_name
-date,Date,,,Date Created
-description,,,true,
-creator,Creator,,,
-subject,,true
-location,,true,,,Location Depicted
-identifier,,,true,Identifier
+title,Title,,,,
+creator,Creator,,,,
+time-period,Time Period,,,,
+date,Date Created,,true,,
+description,Description,,,,
+subject,Subjects,true,,,
+location,Location,true,,,
+latitude,Latitude,,true,,,
+longitude,Longitude,,true,,,
+source,Source,,,,
+original-identifier, Inventory Number,,,,
+identifier,Source Identifier,,true,,
+type,Type,,true,,
+format,Format,,true,,
+language,Language,,true,,
+rights, Rights,,,,
+rightsstatement,Copyright License,,,

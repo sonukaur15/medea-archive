@@ -1,5 +1,7 @@
 field,display_name
 title,Title
-date,Date
-description,Description
 subject,Subjects
+location,Location
+source,Source
+original-identifier, Inventory Number
+time-period,Time Period

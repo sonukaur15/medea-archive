@@ -12,4 +12,7 @@ identifier,Source Identifier,,,,
 type,Type,,,DCTERMS.type,
 format,Format,,,,encodingFormat
 language,Language,,,DCTERMS.language,
-rightsstatement,,,,DCTERMS.rights,license
+time-period,Time Period,,,DCTERMS.date,dateCreated
+original-identifier, Inventory Number,,,,
+rights, Rights,,,,
+rightsstatement,Copyright License,,true,DCTERMS.rights,license
