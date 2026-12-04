@@ -1,18 +1,9 @@
 field,display_name,browse_link,external_link,dc_map,schema_map
-title,Title,,,DCTERMS.title,headline
-creator,Creator,,,DCTERMS.creator,creator
-date,Date Created,,,DCTERMS.date,dateCreated
-description,Description,,,DCTERMS.description,description
-subject,Subjects,true,,DCTERMS.subject,keywords
-location,Location,,,DCTERMS.coverage,contentLocation
-latitude,Latitude,,,,
-longitude,Longitude,,,,
+title,Title,,,,
+description,Description,,,,
+subject,Subjects,true,,,
+location,Location,true,,,
+publisher-digital,Digital Source,,,,
 source,Source,,,,
-identifier,Source Identifier,,,,
-type,Type,,,DCTERMS.type,
-format,Format,,,,encodingFormat
-language,Language,,,DCTERMS.language,
-time-period,Time Period,,,DCTERMS.date,dateCreated
-original-identifier, Inventory Number,,,,
-rights, Rights,,,,
-rightsstatement,Copyright License,,true,DCTERMS.rights,license
+original-identifier,Identifier,,,,
+time-period,Date,,,,

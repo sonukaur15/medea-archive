@@ -1,7 +1,8 @@
 ---
-title: Featured Exhibition
+title: Exhibition
 layout: about
 permalink: /exhibit.html
 ---
 
-this is where my digital exhibit will go!
+digital exhibition/interpretative page
+- Medea on Roman Sarcophagi & associations with death 
