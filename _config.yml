@@ -8,11 +8,11 @@
 # URL VARIABLES
 #
 # site domain, full URL to the production location of your collection
-url: https://sonutron.github.io
+url: https://sonukaur15.github.io
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: /projectdemo
+baseurl: /medea-archive
 # location of code, the full url to your github repository
-source-code: https://github.com/sonutron/projectdemo
+source-code: https://github.com/sonukaur15/medea-archive
 
 
 ##########
