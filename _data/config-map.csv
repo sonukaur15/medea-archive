@@ -1,5 +1,5 @@
 field,display_name,search
-date,Date,true
+time-period,Date,true
 creator,Creator,true
 subject,Subjects,true
 location,Location,true
